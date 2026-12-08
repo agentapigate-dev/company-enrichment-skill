@@ -1,0 +1,52 @@
+{
+  "name": "company-enrichment-skill",
+  "version": "0.1.0",
+  "description": "Read-only B2B company enrichment, website contacts & tech stack, GLEIF KYB/LEI verification, SimilarWeb traffic overview, and ATS hiring velocity Skill (SKILL.md) and MCP server bridge for Claude Code, Cursor, Codex, and OpenClaw.",
+  "type": "module",
+  "author": "agentapigate-dev",
+  "license": "MIT",
+  "homepage": "https://agentapigate.ai/?utm_source=npm_skill&utm_medium=readme&utm_campaign=skills_matrix_company-enrichment-skill",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agentapigate-dev/company-enrichment-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/agentapigate-dev/company-enrichment-skill/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "agent-skills",
+    "skill-md",
+    "claude-code",
+    "cursor",
+    "codex",
+    "openclaw",
+    "company-enrichment",
+    "b2b-data",
+    "kyb",
+    "similarweb",
+    "due-diligence"
+  ],
+  "bin": {
+    "company-enrichment-skill": "./bin/cli.mjs"
+  },
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/readonly-skill.test.mjs"
+  }
+}
